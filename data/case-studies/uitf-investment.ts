@@ -11,7 +11,7 @@ export const uitfInvestment: CaseStudy = {
         title: "Current State",
         points: [
           "14 funds listed with jargon-heavy names",
-          "12-question compliance form up front",
+          "A long, jargon-heavy Client Suitability Assessment up front",
           "Abstract percentage-based projections",
           "'UITF' as the entry point — meaningless to savers",
           "Freeze at the first sign of risk language",
@@ -21,15 +21,15 @@ export const uitfInvestment: CaseStudy = {
         title: "Target State",
         points: [
           "Start from a goal, not a product",
-          "5-question illustrated suitability conversation",
-          "Peso-denominated, concrete projections",
-          "1–3 curated funds matched to the goal",
-          "'You can withdraw anytime' always in view",
+          "An 8-question Risk Profiler with a visible score and a 100% allocation mix",
+          "Peso-denominated projections and a returns calculator",
+          "1–3 suitable funds matched to the profile, with a clear compare path",
+          "A guided application that ends in a calm branch handoff",
         ],
       },
       objectives: [
         "Build a mobile-first investment platform that uses progressive disclosure to defeat overwhelm.",
-        "Reimagine the BSP Client Suitability Assessment as a guided conversation, not a form.",
+        "Reimagine the BSP Client Suitability Assessment as an 8-question Risk Profiler with a clear result, not a wall of a form.",
         "Convert the bank's large base of savers into first-time investors.",
         "Grow UITF AUM in line with market growth while meeting WCAG 2.1 AA.",
       ],
@@ -88,7 +88,7 @@ export const uitfInvestment: CaseStudy = {
         {
           title: "The BSP CSA read as a tedious form",
           detail:
-            "Every competitor treated the mandatory suitability assessment as a compliance hurdle, killing momentum right at the start.",
+            "Every competitor treated the mandatory Client Suitability Assessment as a compliance hurdle, killing momentum right at the start.",
         },
       ],
       personas: [
@@ -114,9 +114,9 @@ export const uitfInvestment: CaseStudy = {
     define: {
       hmw: [
         "How might we start from what someone is saving for instead of which fund they should pick?",
-        "How might we turn the mandatory suitability assessment into momentum rather than a wall?",
+        "How might we turn the mandatory Client Suitability Assessment into a Risk Profiler that builds confidence rather than a wall?",
         "How might we make possible outcomes concrete and reassuring instead of abstract and scary?",
-        "How might we shrink choice to the few options that actually fit a person's goal?",
+        "How might we shrink choice to the few funds that actually fit a person's risk profile?",
       ],
       journey: [
         {
@@ -133,7 +133,7 @@ export const uitfInvestment: CaseStudy = {
         },
         {
           stage: "Suitability",
-          action: "Hits a 12-question form",
+          action: "Hits a long compliance form",
           emotion: "negative",
           thought: "Ugh, a test. Maybe later.",
         },
@@ -152,7 +152,7 @@ export const uitfInvestment: CaseStudy = {
       ],
       affinity: [
         "Goals are the language; funds are the implementation detail.",
-        "Compliance can be an experience, not a toll gate.",
+        "A Risk Profiler can be an experience, not a toll gate.",
         "Concreteness (pesos, timelines) defuses loss aversion.",
         "Liquidity reassurance unlocks the first commitment.",
       ],
@@ -165,31 +165,31 @@ export const uitfInvestment: CaseStudy = {
             "The platform opens with 'What are you saving for?' — house, emergency fund, travel, retirement — so investing starts from intent, not product.",
         },
         {
-          title: "CSA as a 5-question conversation",
+          title: "Risk Profiler as an 8-question CSA",
           detail:
-            "The 12-question BSP suitability form became a 5-question illustrated conversation that feels like guidance, keeping momentum intact.",
+            "The inherited Client Suitability Assessment became a focused 8-question Risk Profiler — Investment Needs, Knowledge & Experience, and Risk Tolerance — with visible progress and one answer per question.",
         },
         {
-          title: "Curated choice (1–3 funds)",
+          title: "A score, a 100% mix, and 1–3 suitable funds",
           detail:
-            "Instead of 14 funds, the system presents the 1–3 that fit the user's goal and risk profile — decision, not research project.",
+            "Results open on a clear risk score and a Moderately Conservative (or other) profile, with an allocation mix that always sums to 100% and a short list of suitable funds — decision, not a 14-fund research project.",
         },
         {
-          title: "Peso-denominated projections",
+          title: "Fund comparison and a peso returns calculator",
           detail:
-            "Outcomes shown as concrete pesos — '₱6,200 from ₱5,000' — instead of abstract percentages users couldn't feel.",
+            "Side-by-side fund facts and a calculator that turns annualized returns into an estimated peso value — concrete enough to act on, with a plain-language 'not a guarantee' disclaimer.",
         },
         {
-          title: "Persistent liquidity reassurance",
+          title: "Guided application and a calm branch handoff",
           detail:
-            "'You can withdraw anytime' stays visible throughout, directly answering the loss-aversion fear that froze users.",
+            "Account selection, consent, and a submitted state with a reference number, a password-encrypted PDF summary, and a nearby branch card — so the first-time investor knows exactly what to do next.",
         },
       ],
       wireframe: {
         title: "Goal-First Entry",
         screen: "goal-first",
         caption:
-          "The first screen asks about the person's life, not the bank's product catalog.",
+          "An early concept asked about the person's life, not the bank's product catalog — a principle that carried into the shipped application and Risk Profiler.",
         rows: [
           "  Ano ang pinapon mo? / What are you saving for?",
           "┌───────────────┐  ┌───────────────┐",
@@ -217,12 +217,12 @@ export const uitfInvestment: CaseStudy = {
         },
         {
           round: "Round 3",
-          focus: "CSA as guided conversation",
+          focus: "Risk Profiler as an 8-question CSA",
           outcome: "Suitability drop-off nearly eliminated",
         },
         {
           round: "Round 4",
-          focus: "Peso projections + liquidity copy",
+          focus: "Results, fund compare, and peso calculator",
           outcome: "Loss-aversion hesitation fell; conversions rose",
         },
         {
@@ -234,7 +234,7 @@ export const uitfInvestment: CaseStudy = {
     },
     outcomes: {
       intro:
-        "Reframing product as goal and form as conversation turned a stagnant line of business into the bank's fastest-growing one.",
+        "A clearer Risk Profiler, matched funds, and a guided application turned a stagnant line of business into the bank's fastest-growing one.",
       metrics: [
         {
           value: "+142%",
@@ -287,50 +287,76 @@ export const uitfInvestment: CaseStudy = {
   prototypes: [
     {
       id: "uitf-01",
-      src: "/images/case-studies/uitf-investment/01-goal-first-entry.jpg",
-      title: "Goal-First Entry",
+      src: "/images/case-studies/uitf-investment/01-account-eligibility.jpg",
+      title: "Investment Fund Application",
       caption:
-        "“What are you saving for?” — Bahay, Emergency Fund, Travel, Retirement. Removes the word “UITF” as the first barrier.",
-      decision: "Goal-first navigation",
+        "Step 1 of 4: Account Selection. A deposit account is required; the investor chooses the Bank or Family Savings Bank, agrees to data privacy and sharing, and continues with a visible progress bar.",
+      decision: "Guided application",
+      layout: "desktop",
+      width: 1440,
+      height: 1024,
     },
     {
       id: "uitf-02",
-      src: "/images/case-studies/uitf-investment/02-guided-csa-conversation.jpg",
-      title: "Guided CSA Conversation",
+      src: "/images/case-studies/uitf-investment/02-risk-profiler-csa.jpg",
+      title: "Risk Profiler — 8-Question CSA",
       caption:
-        "12-question BSP CSA form rewritten as a 5-step illustrated chat with Taglish reply chips.",
-      decision: "CSA as guided conversation",
+        "The Client Suitability Assessment, rewritten as a focused Risk Profiler: Investment Needs, Knowledge & Experience, and Risk Tolerance, with one answer per question and clear progress.",
+      decision: "8-question Risk Profiler",
+      layout: "desktop",
+      width: 1440,
+      height: 1024,
     },
     {
       id: "uitf-03",
-      src: "/images/case-studies/uitf-investment/03-peso-projection-funds.jpg",
-      title: "Peso Projection + Curated Funds",
+      src: "/images/case-studies/uitf-investment/03-risk-profile-results.jpg",
+      title: "Results and Asset Allocation",
       caption:
-        "“If you invest ₱5,000 today… ≈ ₱6,200 in 3 years.” Only 1–3 funds shown, plus “withdraw anytime.”",
-      decision: "Curated choice + peso projections",
+        "Score 150 · Moderately Conservative. A Growth donut and a 55% / 25% / 20% mix that sums to 100%, plus three suitable funds and an Invest Now path.",
+      decision: "Profile results + 100% mix",
+      layout: "mobile",
+      width: 720,
+      height: 1600,
     },
     {
       id: "uitf-04",
-      src: "/images/case-studies/uitf-investment/04-empty-state-first-time.jpg",
-      title: "First-Time / Empty State",
+      src: "/images/case-studies/uitf-investment/04-fund-detail.jpg",
+      title: "Fund Detail and Performance",
       caption:
-        "Encouraging empty state for the 97% of savers who have never invested.",
-      decision: "Progressive disclosure onboarding",
+        "Short Term Fund at NAVPU 154.70, with fund facts (PHP, ₱10,000 minimum, 0.50% p.a. trust fee) and a Graph / Table view of illustrative performance.",
+      decision: "Curated fund detail",
+      layout: "desktop",
+      width: 1440,
+      height: 1024,
     },
     {
       id: "uitf-05",
-      src: "/images/case-studies/uitf-investment/05-risk-warning-heads-up.jpg",
-      title: "Soft Risk Heads-Up",
+      src: "/images/case-studies/uitf-investment/05-compare-returns.jpg",
+      title: "Compare Funds and Returns Calculator",
       caption:
-        "Loss-aversion handled with a calm warning and a safer-options path — no fear language.",
-      decision: "Loss-aversion handling",
+        "Side-by-side comparison of three suitable funds, a YTD / 1Y / 3Y / 5Y chart, and a calculator that turns ₱50,000 over 3 years into an estimated ₱55,919 — with a plain-language disclaimer.",
+      decision: "Compare + peso calculator",
+      layout: "desktop",
+      width: 1440,
+      height: 1024,
+    },
+    {
+      id: "uitf-06",
+      src: "/images/case-studies/uitf-investment/06-application-submitted.jpg",
+      title: "Application Submitted and Branch Handoff",
+      caption:
+        "Reference INV-2026-084291, a password-encrypted PDF summary, and a nearby branch card so the first-time investor knows exactly how to finish account opening.",
+      decision: "Calm branch handoff",
+      layout: "mobile",
+      width: 720,
+      height: 1600,
     },
   ],
 
   keyLearnings: [
     "People invest in goals, not products. Leading with 'what are you saving for?' unlocked an audience the fund list had turned away.",
-    "Compliance is an experience you design, not a form you inherit. The suitability conversation drove momentum instead of killing it.",
-    "Concreteness beats accuracy for motivation. Peso projections moved people that mathematically-correct percentages never could.",
-    "Reassurance is conversion. Making liquidity impossible to miss defused the single biggest reason savers stayed on the sidelines.",
+    "Compliance is an experience you design, not a form you inherit. The 8-question Risk Profiler drove momentum instead of killing it.",
+    "Concreteness beats accuracy for motivation. A peso returns calculator and a 100% allocation mix moved people that raw percentages never could.",
+    "A calm handoff is conversion. A reference number, an encrypted summary, and a nearby branch made the last step feel safe instead of unfinished.",
   ],
 };

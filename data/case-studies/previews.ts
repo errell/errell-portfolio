@@ -85,7 +85,7 @@ export const uitfInvestmentPreview: CaseStudyPreview = {
   number: "02",
   title: "Mobile-First UITF Investment Platform",
   subtitle:
-    "Turning first-time savers into first-time investors by reframing a compliance form as a guided conversation — and 'UITF' as a goal you can picture.",
+    "Turning first-time savers into first-time investors with a guided Risk Profiler, an 8-question Client Suitability Assessment, and fund recommendations they can actually act on.",
   industry: "Wealth & Investments",
   timeline: "20 Weeks · 5 Sprints",
   team: "1 UX Lead, 2 UX Designers, 1 Researcher, 1 Financial Content Specialist",

@@ -106,12 +106,19 @@ export interface OutcomesSection {
   metrics: Metric[];
 }
 
+export type PrototypeLayout = "mobile" | "desktop";
+
 export interface PrototypeScreen {
   id: string;
   src: string;
   title: string;
   caption: string;
   decision: string;
+  /** Visual frame in the prototype gallery. Defaults to mobile (phone). */
+  layout?: PrototypeLayout;
+  /** Intrinsic pixel size of the screen image. Defaults: 720×1600 mobile, 1440×1024 desktop. */
+  width?: number;
+  height?: number;
 }
 
 export interface CaseStudy {

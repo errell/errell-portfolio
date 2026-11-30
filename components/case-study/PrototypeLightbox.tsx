@@ -21,6 +21,10 @@ const FOCUSABLE =
   'button, [href], input, select, textarea, [tabindex]:not([tabindex="-1"])';
 
 export function PrototypeLightbox({ screen, onClose }: Props) {
+  const desktop = screen.layout === "desktop";
+  const width = screen.width ?? (desktop ? 1440 : 720);
+  const height = screen.height ?? (desktop ? 1024 : 1600);
+
   const dialogRef = useRef<HTMLDivElement>(null);
   const closeRef = useRef<HTMLButtonElement>(null);
   const previouslyFocused = useRef<HTMLElement | null>(null);
@@ -107,7 +111,11 @@ export function PrototypeLightbox({ screen, onClose }: Props) {
         aria-describedby={captionId}
         tabIndex={-1}
         onKeyDown={onDialogKeyDown}
-        className="relative flex max-h-[min(92vh,920px)] w-full max-w-lg flex-col items-center gap-4 outline-none"
+        className={
+          desktop
+            ? "relative flex max-h-[min(92vh,920px)] w-full max-w-5xl flex-col items-center gap-4 outline-none"
+            : "relative flex max-h-[min(92vh,920px)] w-full max-w-lg flex-col items-center gap-4 outline-none"
+        }
       >
         <button
           ref={closeRef}
@@ -132,19 +140,25 @@ export function PrototypeLightbox({ screen, onClose }: Props) {
           </svg>
         </button>
 
-        <div className="relative mx-auto aspect-[360/800] w-[min(100%,min(72vw,340px))] overflow-hidden rounded-[1.75rem] border border-white/10 bg-[#FFFBFE] shadow-[0_24px_80px_rgba(0,0,0,0.55)] ring-1 ring-white/10">
+        <div
+          className={
+            desktop
+              ? "relative mx-auto aspect-[1440/1024] w-full overflow-hidden rounded-xl border border-white/10 bg-[#F7F9FA] shadow-[0_24px_80px_rgba(0,0,0,0.55)] ring-1 ring-white/10"
+              : "relative mx-auto aspect-[360/800] w-[min(100%,min(72vw,340px))] overflow-hidden rounded-[1.75rem] border border-white/10 bg-[#FFFBFE] shadow-[0_24px_80px_rgba(0,0,0,0.55)] ring-1 ring-white/10"
+          }
+        >
           <Image
             src={screen.src}
             alt={`${screen.title}: ${screen.caption}`}
-            width={720}
-            height={1600}
-            sizes="(max-width: 640px) 72vw, 340px"
-            className="h-full w-full object-cover object-top"
+            width={width}
+            height={height}
+            sizes={desktop ? "(max-width: 1024px) 92vw, 1024px" : "(max-width: 640px) 72vw, 340px"}
+            className="h-full w-full object-contain object-top"
             priority
           />
         </div>
 
-        <div className="w-full max-w-sm rounded-2xl border border-white/10 bg-black/60 px-4 py-3 text-center backdrop-blur-md">
+        <div className={`w-full ${desktop ? "max-w-2xl" : "max-w-sm"} rounded-2xl border border-white/10 bg-black/60 px-4 py-3 text-center backdrop-blur-md`}>
           <h3
             id={titleId}
             className="font-sora text-sm font-semibold text-primary"

@@ -226,7 +226,7 @@ const en = {
     "uitf-investment": {
       title: "Mobile-First UITF Investment Platform",
       subtitle:
-        "Turning first-time savers into first-time investors by reframing a compliance form as a guided conversation — and 'UITF' as a goal you can picture.",
+        "Turning first-time savers into first-time investors with a guided Risk Profiler, an 8-question Client Suitability Assessment, and fund recommendations they can actually act on.",
     },
     "payments-hub": {
       title: "Unified Payments & Transfer Hub",
@@ -448,7 +448,7 @@ const tl: Dict = {
     "uitf-investment": {
       title: "Mobile-First na UITF Investment Platform",
       subtitle:
-        "Ginagawang first-time investors ang mga first-time savers sa pamamagitan ng pagbabago ng compliance form tungong gabay na usapan — at ng 'UITF' tungong layuning naiisip mo.",
+        "Ginagawang first-time investors ang mga first-time savers sa pamamagitan ng gabay na Risk Profiler, 8-tanong na Client Suitability Assessment, at mga rekomendasyon ng pondo na kayang sundan.",
     },
     "payments-hub": {
       title: "Pinag-isang Payments & Transfer Hub",
