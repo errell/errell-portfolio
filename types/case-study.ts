@@ -1,5 +1,5 @@
 export interface Metric {
-  /** The headline value, e.g. "58%", "₱2.1B", "5.8 min", "4.7/5.0" */
+  /** The headline value, e.g. "58%", "₱854B", "5.8 min", "4.7/5.0" */
   value: string;
   /** Short label under the value */
   label: string;

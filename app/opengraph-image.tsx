@@ -62,7 +62,7 @@ export default function OpengraphImage() {
         </div>
 
         <div style={{ display: "flex", gap: 40, fontSize: 26, color: "#FFB347" }}>
-          <span>₱2.1B AUM</span>
+          <span>₱854B AUM</span>
           <span>71% fewer errors</span>
           <span>58% less drop-off</span>
         </div>

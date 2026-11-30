@@ -46,7 +46,7 @@ export const experience: ExperienceEntry[] = [
     context: "AI Platform Teams · Wealth",
     points: [
       "Led UX for enterprise AI platform products using Enterprise Design Thinking.",
-      "Drove the UITF investment platform that generated ₱2.1B in new AUM within six months.",
+      "Led UX for the UITF investment platform and first-time investor Risk Profiler while the bank's standalone trust arm grew to ₱854B AUM in 2020 (+16.8% YoY) and ₱882B by end-2021.",
       "Partnered with product and engineering to ship complex B2B experiences.",
       "Facilitated design workshops and playbacks with enterprise stakeholders.",
     ],

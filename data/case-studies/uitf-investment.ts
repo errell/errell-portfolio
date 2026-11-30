@@ -6,7 +6,7 @@ export const uitfInvestment: CaseStudy = {
   sections: {
     overview: {
       problem:
-        "Only 3% of savings account holders had ever invested in a UITF. Assets under management grew a flat 4% YoY while the market grew 18%. The money and the appetite existed — the digital interface was the barrier standing between savers and their goals.",
+        "First-time retail investors faced dense paper and branch suitability forms and jargon-heavy fund tables, even as the bank's standalone trust arm was scaling rapidly — from ₱591B in assets under management in 2018 to ₱854B in 2020. The money and the appetite existed — the digital interface was the barrier standing between savers and their goals.",
       currentState: {
         title: "Current State",
         points: [
@@ -228,57 +228,54 @@ export const uitfInvestment: CaseStudy = {
         {
           round: "Round 5",
           focus: "Accessibility & polish",
-          outcome: "WCAG 2.1 AA verified; 91% task success",
+          outcome: "WCAG 2.1 AA verified across the 8-question CSA and application screens",
         },
       ],
     },
     outcomes: {
       intro:
-        "A clearer Risk Profiler, matched funds, and a guided application turned a stagnant line of business into the bank's fastest-growing one.",
+        "The Risk Profiler, matched funds, and a guided application were designed to bring first-time investors into a trust business that was already scaling: the bank's standalone trust arm grew from ₱591B in 2018 to ₱854B in 2020 (+16.8% YoY), and to ₱882B by end-2021.",
       metrics: [
         {
-          value: "+142%",
-          label: "New UITF investors",
-          tooltip: "First-time customers who invested in a Unit Investment Trust Fund via the product.",
-          baseline: "vs. prior year",
+          value: "₱854B",
+          label: "Trust-arm AUM (2020)",
+          tooltip:
+            "Firm-level public figure from the bank's 2020 Integrated Report (Note 24) for its standalone trust corporation (up from ₱591B in 2018 and ₱731B in 2019). Reflects firm-wide trust & fund assets, not a single-feature attribution.",
+          baseline: "up +16.8% YoY from ₱731B",
           direction: "up",
-          countTo: 142,
+          countTo: 854,
+          prefix: "₱",
+          suffix: "B",
+          icon: "peso",
+        },
+        {
+          value: "+56%",
+          label: "5-year AUM growth",
+          tooltip:
+            "Firm-level public figure from the bank's 2021 Integrated Report: standalone trust-arm AUM grew 56% from 2016 to 2021 while the client base more than doubled.",
+          baseline: "₱882B by end-2021",
+          direction: "up",
+          countTo: 56,
           prefix: "+",
           suffix: "%",
           icon: "trend-up",
         },
         {
-          value: "91%",
-          label: "Task success rate",
-          tooltip: "Share of usability-test participants who completed the primary investment task.",
-          countTo: 91,
+          value: "18%",
+          label: "Trust market share",
+          tooltip:
+            "Firm-level public figure reported for the bank's trust arm as of September 2021 (₱881B AUM; 16% share at end-2022, with 47% share in UITF bond funds).",
+          baseline: "as of Sept 2021",
+          countTo: 18,
           suffix: "%",
           icon: "check",
         },
         {
-          value: "44%",
-          label: "Fewer UITF support tickets",
-          tooltip: "Reduction in UITF-related help requests after the redesign.",
-          direction: "down",
-          countTo: 44,
-          suffix: "%",
-          icon: "trend-down",
-        },
-        {
-          value: "₱2.1B",
-          label: "New AUM",
-          tooltip: "Assets Under Management — total customer money invested through the product.",
-          baseline: "within 6 months",
-          countTo: 2.1,
-          prefix: "₱",
-          suffix: "B",
-          decimals: 1,
-          icon: "peso",
-        },
-        {
           value: "AA",
-          label: "WCAG 2.1 compliance",
-          tooltip: "Web Content Accessibility Guidelines — accessibility standard for inclusive UI.",
+          label: "WCAG 2.1 accessible",
+          tooltip:
+            "Design and engineering compliance target for the first-time investor Risk Profiler and UITF application screens (desktop and mobile).",
+          baseline: "8-question CSA flow",
           icon: "accessibility",
         },
       ],

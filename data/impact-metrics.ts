@@ -10,13 +10,13 @@ export const impactMetrics: Metric[] = [
     suffix: "+",
   },
   {
-    value: "₱2.1B",
-    label: "New AUM Generated",
-    tooltip: "Assets Under Management — total customer money invested through the product.",
-    countTo: 2.1,
+    value: "₱854B",
+    label: "Trust-arm AUM (2020)",
+    tooltip:
+      "Firm-level public figure from the bank's 2020 Integrated Report (Note 24) for its standalone trust corporation (₱854B, up +16.8% YoY from ₱731B). Reflects firm-wide trust & fund assets, not a single-feature attribution.",
+    countTo: 854,
     prefix: "₱",
     suffix: "B",
-    decimals: 1,
   },
   {
     value: "71%",
