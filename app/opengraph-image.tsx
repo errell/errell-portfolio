@@ -61,10 +61,10 @@ export default function OpengraphImage() {
           </div>
         </div>
 
-        <div style={{ display: "flex", gap: 40, fontSize: 26, color: "#FFB347" }}>
-          <span>₱854B AUM</span>
-          <span>71% fewer errors</span>
-          <span>58% less drop-off</span>
+        <div style={{ display: "flex", gap: 36, fontSize: 24, color: "#FFB347" }}>
+          <span>5+ Agile Squads Led</span>
+          <span>15+ Years Experience</span>
+          <span>6 PH Bank Products</span>
         </div>
       </div>
     ),

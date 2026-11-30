@@ -10,23 +10,6 @@ export const impactMetrics: Metric[] = [
     suffix: "+",
   },
   {
-    value: "₱854B",
-    label: "Trust-arm AUM (2020)",
-    tooltip:
-      "Firm-level public figure from the bank's 2020 Integrated Report (Note 24) for its standalone trust corporation (₱854B, up +16.8% YoY from ₱731B). Reflects firm-wide trust & fund assets, not a single-feature attribution.",
-    countTo: 854,
-    prefix: "₱",
-    suffix: "B",
-  },
-  {
-    value: "71%",
-    label: "Error Rate Reduction",
-    tooltip: "Drop in payment/input errors after redesigning the payments experience.",
-    countTo: 71,
-    suffix: "%",
-    direction: "down",
-  },
-  {
     value: "15+",
     label: "Years Enterprise UX",
     tooltip: "Years designing and shipping enterprise digital products, mainly banking & fintech.",

@@ -39,8 +39,6 @@ const en = {
     eyebrow: "Impact, by the numbers",
     labels: [
       "Agile Squads Led",
-      "Trust-arm AUM (2020)",
-      "Error Rate Reduction",
       "Years Enterprise UX",
       "PH Bank Products Shipped",
     ],
@@ -261,8 +259,6 @@ const tl: Dict = {
     eyebrow: "Ang epekto, sa mga numero",
     labels: [
       "Agile Squads na Pinamunuan",
-      "AUM ng Trust Arm (2020)",
-      "Bawas sa Error Rate",
       "Taon ng Enterprise UX",
       "Produkto ng PH Bank na Nailunsad",
     ],

@@ -20,7 +20,7 @@ export function ImpactBar() {
             {t.impact.eyebrow}
           </p>
         </Reveal>
-        <dl className="grid grid-cols-2 gap-8 sm:grid-cols-3 lg:grid-cols-5">
+        <dl className="grid grid-cols-1 gap-10 sm:grid-cols-3 sm:gap-8">
           {impactMetrics.map((m, i) => {
             const label = t.impact.labels[i];
             return (
