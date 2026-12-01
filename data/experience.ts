@@ -16,7 +16,7 @@ export interface ExperienceEntry {
 // Employer names are described by type per confidentiality constraints.
 export const experience: ExperienceEntry[] = [
   {
-    period: "Mar 2022 – Present",
+    period: "Mar 2022 – Dec 2026",
     role: "UX Design Manager / Project Manager / Squad UX Lead",
     org: "Major Philippine Universal Bank (via Accenture)",
     context: "Digital Banking · Payments",

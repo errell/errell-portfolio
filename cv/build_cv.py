@@ -381,7 +381,7 @@ def build():
     section_bar(doc, "Professional Experience", content_width_dxa)
 
     # Accenture
-    job_heading(doc, "UX Design Manager / Project Manager / Squad UX Lead", "Mar 2022 – Present", content_width_dxa)
+    job_heading(doc, "UX Design Manager / Project Manager / Squad UX Lead", "Mar 2022 – Dec 2026", content_width_dxa)
     para(doc, "Accenture Philippines · Embedded: Major Philippine Universal Bank (Confidential)",
          size=9, color=MUTED, before=0, after=0, space=1.0)
     para(doc,
