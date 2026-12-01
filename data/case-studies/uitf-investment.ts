@@ -237,14 +237,13 @@ export const uitfInvestment: CaseStudy = {
         "The Risk Profiler, matched funds, and a guided application were designed to bring first-time investors into a trust business that was already scaling: the bank's standalone trust arm grew from ₱591B in 2018 to ₱854B in 2020 (+16.8% YoY), and to ₱882B by end-2021.",
       metrics: [
         {
-          value: "₱854B",
+          value: "854B",
           label: "Trust-arm AUM (2020)",
           tooltip:
             "Firm-level public figure from the bank's 2020 Integrated Report (Note 24) for its standalone trust corporation (up from ₱591B in 2018 and ₱731B in 2019). Reflects firm-wide trust & fund assets, not a single-feature attribution.",
           baseline: "up +16.8% YoY from ₱731B",
           direction: "up",
           countTo: 854,
-          prefix: "₱",
           suffix: "B",
           icon: "peso",
         },

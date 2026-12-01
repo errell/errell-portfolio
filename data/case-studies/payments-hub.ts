@@ -260,11 +260,10 @@ export const paymentsHub: CaseStudy = {
           icon: "phone",
         },
         {
-          value: "₱12.2M",
+          value: "12.2M",
           label: "Monthly support savings",
           tooltip: "Estimated monthly support-cost savings from fewer payment-related calls.",
           countTo: 12.2,
-          prefix: "₱",
           suffix: "M",
           decimals: 1,
           icon: "peso",

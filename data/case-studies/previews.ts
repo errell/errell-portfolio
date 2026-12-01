@@ -92,14 +92,13 @@ export const uitfInvestmentPreview: CaseStudyPreview = {
   tags: ["Banking", "Wealth", "Fintech"],
   heroMetrics: [
     {
-      value: "₱854B",
+      value: "854B",
       label: "Trust-arm AUM (2020)",
       tooltip:
         "Firm-level public figure from the bank's 2020 Integrated Report (Note 24) for its standalone trust corporation (up from ₱591B in 2018 and ₱731B in 2019). Reflects firm-wide trust & fund assets, not a single-feature attribution.",
       baseline: "up +16.8% YoY from ₱731B",
       direction: "up",
       countTo: 854,
-      prefix: "₱",
       suffix: "B",
       icon: "peso",
     },
@@ -136,7 +135,7 @@ export const uitfInvestmentPreview: CaseStudyPreview = {
   ],
   previewMetrics: [
     {
-      value: "₱854B",
+      value: "854B",
       label: "Trust-arm AUM (2020)",
       tooltip:
         "Firm-level public figure from the bank's 2020 Integrated Report (Note 24) for its standalone trust corporation. Reflects firm-wide trust & fund assets, not a single-feature attribution.",
@@ -184,12 +183,11 @@ export const paymentsHubPreview: CaseStudyPreview = {
       icon: "trend-down",
     },
     {
-      value: "₱12.2M",
+      value: "12.2M",
       label: "Monthly savings",
       tooltip: "Estimated monthly support-cost savings from fewer payment-related calls.",
       baseline: "support cost",
       countTo: 12.2,
-      prefix: "₱",
       suffix: "M",
       decimals: 1,
       icon: "peso",
@@ -213,7 +211,7 @@ export const paymentsHubPreview: CaseStudyPreview = {
       direction: "down",
     },
     {
-      value: "₱12.2M",
+      value: "12.2M",
       label: "Monthly support savings",
       tooltip: "Estimated monthly support-cost savings from fewer payment-related calls.",    },
   ],

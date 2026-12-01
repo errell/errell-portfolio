@@ -1,5 +1,5 @@
 export interface Metric {
-  /** The headline value, e.g. "58%", "₱854B", "5.8 min", "4.7/5.0" */
+  /** The headline value, e.g. "58%", "854B", "5.8 min", "4.7/5.0" */
   value: string;
   /** Short label under the value */
   label: string;
@@ -9,7 +9,7 @@ export interface Metric {
   direction?: "up" | "down";
   /** Optional numeric target for count-up animation. If omitted, value renders as-is. */
   countTo?: number;
-  /** Optional prefix/suffix wrapping a counted number, e.g. prefix "₱", suffix "B" */
+  /** Optional prefix/suffix wrapping a counted number, e.g. prefix "+", suffix "%" */
   prefix?: string;
   suffix?: string;
   /** Decimal places to show while counting */
